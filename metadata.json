@@ -1,0 +1,6 @@
+{
+  "name": "UIT CampusMart",
+  "description": "Exclusive student-to-student campus marketplace for University Institute of Technology, RGPV Bhopal, powered by enrollment-verified accounts and real-time chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
